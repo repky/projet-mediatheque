@@ -1,0 +1,4 @@
+mediatheque
+*.o
+livres.txt
+adherants.txt
